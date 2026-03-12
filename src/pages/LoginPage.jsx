@@ -21,7 +21,7 @@ export default function LoginPage() {
         { id: response.data.id, username: response.data.username, email: response.data.email },
         response.data.token
       )
-      navigate('/dashboard')
+      navigate('/map')
     } catch (err) {
       setError('Email o contraseña incorrectos')
     } finally {
